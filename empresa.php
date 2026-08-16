@@ -41,20 +41,59 @@
         </nav>
 
         <!-- Container -->
-        <div class="container-fluid" style="background-color:#8fbfec;">
-        Hola empresa<br>
-            <a href="index.php">Ir a Principal</a><br>
-            <a href="empresa.php">Ir a Empresa</a><br>
-            <a href="productos.php">Ir a Productos</a><br>
-            <a href="servicios.php">Ir a Servicios</a><br>
-            <a href="contacto.php">Ir a Contacto</a><br>
+
+        <div class="container-fluid p-5 text-center"
+            style="background-color:#8fbfec;">
+
+            <h1 class="display-4 fw-bold mb-5">Bienvenido a Empresa Cualquiera!</h1>
+
+            <!-- Contenedor de las tarjetas -->
+            <div class="container">
+                <h2 class="text-center mb-4">Que ofrecemos?</h2>
+                <div class="row g-4">
+                    <!-- Tarjeta de productos -->
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm text-center p-4">
+                            <div class="card-body">
+                                <h3 class="card-title">Productos</h3>
+                                <p class="card-text">Conoce todos los productos que tenemos.</p>
+                                <a href="productos.php"class="btn btn-primary">Ver productos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de servicios -->
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm text-center p-4">
+                            <div class="card-body">
+                                <h3 class="card-title">Servicios</h3>
+                                <p class="card-text">Descubre los servicios que ofrecemos.</p>
+                                <a href="servicios.php"class="btn btn-primary">Ver servicios</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de contacto -->
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm text-center p-4">
+                            <div class="card-body">
+                                <h3 class="card-title">Contacto</h3>
+                                <p class="card-text">Ponte en contacto con nosotros.</p>
+                                <a href="contacto.php"class="btn btn-primary">Contactarnos</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+
         <!-- Footer -->
-        <div class="container-fluid" style="background-color:rgb(9,96,174);">
+        <div class="container-fluid text-white text-center"
+            style="background-color:rgb(9,96,174);">
             <div class="row">
                 <div class="col-4"></div>
                 <div class="col-4">
-                    <strong class="text-white">Miempresa@2026.cl</strong></div>
+                    <strong class="text-white text-center">Miempresa@2026.cl</strong></div>
                 <div class="col-4"></div>
                 </div>
         </div>
